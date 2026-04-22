@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="updateSync=true" audit="true" db_object_id="625cc68347588f50a4ecb565316d435b" extends="task" label="My To Do Table" max_length="40" name="x_snc_first_ide_ap_to_do" type="collection">
+        <element attributes="edge_encryption_enabled=true,updateSync=false" choice="1" default="today" display="true" label="Deadline" max_length="40" name="deadline" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Choice2 Label" sequence="1" value="choice2"/>
+                <element hint="hint" inactive_on_update="false" label="Choice1 Label" sequence="0" value="choice1"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Status" max_length="40" name="status" type="string"/>
+    </element>
+</database>
